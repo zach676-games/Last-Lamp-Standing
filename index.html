@@ -1357,17 +1357,18 @@ function claim(id){if(save.uid===id)return;if(save.uid){const old={};for(const k
     keep();record();account();if(mode==='shop')prices()},()=>{cloud='off';account()})})().catch(()=>{cloud='off';account()});
 
 /* ---------- admin panel ----------
-   Only a salted, slow hash of the password is stored, in admin/lock, which only the game's owner may write. */
+   Only a salted, slow hash of the password is stored, in admin/lock, which only the game's owner may write; LOCK is a copy of it. */
 let admIn=false,admSet=false,admFrom=false,admTries=0,admWait=0;
 const hex=b=>[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join(''),admSay=t=>$('admMsg').textContent=t;
 async function digest(pw,salt){const e=new TextEncoder(),k=await crypto.subtle.importKey('raw',e.encode(pw),'PBKDF2',false,['deriveBits']);return hex(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:e.encode(salt),iterations:310000},k,256))}
 const within=(p,ms)=>Promise.race([p,new Promise((_,n)=>setTimeout(()=>n(Error('slow')),ms))]);
-async function readLock(){const s=await within(dbH.doc('admin/lock').get(),10000);if(!s.exists){if(s.metadata&&s.metadata.fromCache)throw Error('cache');return null}return s.data()}
+/* a salted, slow hash of the admin password, so the panel also opens with no Claude sign-in; the saved one wins when it can be read */
+const LOCK={salt:'09bccb5e353aa2ac38889c4da9581bf3',hash:'bbf09e9650a7d944c0ec595c5692668327298953fc67b424c0a76a2643085751'};
+async function readLock(){if(!dbH)return LOCK;try{return await savedLock()||LOCK}catch(e){return LOCK}}
+async function savedLock(){const s=await within(dbH.doc('admin/lock').get(),4000);if(!s.exists){if(s.metadata&&s.metadata.fromCache)throw Error('cache');return null}return s.data()}
 function admForm(set){admSet=set;$('admF').hidden=false;$('admB').hidden=true;$('admP').value=$('admP2').value='';$('admP2').hidden=$('admL2').hidden=!set;$('admL').textContent=set?'New password':'Password';$('admGo').textContent=set?'Save password':'Open';$('admP').autocomplete=set?'new-password':'off';if(!touch)$('admP').focus()}
 async function admOpen(){if(mode==='play'){admFrom=!over;pause()}$('adm').hidden=false;if(admIn){admDraw();return}
-  $('admF').hidden=$('admB').hidden=true;admSay('Checking...');
-  if(!dbH){admSay(cloud==='checking'?'Still checking your Claude sign-in. Try again in a moment.':'Sign in to Claude to use the admin panel.');return}
-  try{const l=await readLock();if($('adm').hidden)return;admForm(!l);admSay(l?'Enter the admin password.':'No password yet. The game owner can choose one now. Pick one you do not use anywhere else.')}catch(e){admSay('Could not check the password. Close this and try again.')}}
+  admForm(false);admSay('Enter the admin password.')}
 function admClose(){$('adm').hidden=true;$('admP').value=$('admP2').value='';if(admFrom&&mode==='pause'&&!over)resume();admFrom=false}
 $('admF').addEventListener('submit',async e=>{e.preventDefault();const pw=$('admP').value,go=$('admGo');if(go.disabled)return;
   if(admSet){if(pw.length<8){admSay('Use at least 8 characters.');return}if(pw!==$('admP2').value){admSay('The two passwords do not match.');return}}
@@ -1389,7 +1390,7 @@ function admDraw(){$('admF').hidden=true;$('admB').hidden=false;const off=!live(
 const admHit=(box,f)=>$(box).addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled||!admIn)return;const t=b.textContent;f(b);if(box!=='admT')dirty=true;if(box!=='admT')admDraw();admSay(t+(box==='admT'?adm[b.dataset.k]?': on':': off':': done'))});
 admHit('admT',b=>{const k=b.dataset.k;adm[k]=!adm[k];b.setAttribute('aria-pressed',adm[k])});admHit('admM',b=>ADM_M[b.dataset.i][1]());admHit('admG',b=>admGive(Object.keys(GUN)[b.dataset.i]));admHit('admA',b=>admGo(POI[b.dataset.i]));
 admHit('admC',b=>{ADM_C[b.dataset.i][1]();keep();record();if(mode==='shop')prices()});
-$('edge').onclick=()=>$('adm').hidden?admOpen():admClose();$('admX').onclick=admClose;$('admNew').onclick=()=>{admForm(true);admSay('Choose a new password.')};$('admOut').onclick=()=>{admIn=false;for(const k in adm)adm[k]=false;admClose()};
+$('edge').onclick=()=>$('adm').hidden?admOpen():admClose();$('admX').onclick=admClose;$('admNew').onclick=()=>{if(!dbH){admSay('Changing the password needs the game open in Claude, signed in as its owner.');return}admForm(true);admSay('Choose a new password.')};$('admOut').onclick=()=>{admIn=false;for(const k in adm)adm[k]=false;admClose()};
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('adm').hidden)admClose()});
 
 /* ---------- screens ---------- */
