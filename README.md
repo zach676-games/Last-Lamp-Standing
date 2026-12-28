@@ -6,7 +6,9 @@ It is single-player: the other 23 lamplings and both bosses are controlled by th
 
 ## Play
 
-The whole game is one file, `index.html`. Download it and open it in a modern browser. You need an internet connection, because the 3D library (three.js) and the font load from the web.
+**[Play it in your browser](https://zach676-games.github.io/Last-Lamp-Standing/)**
+
+The whole game is one file, `index.html`. You can also download it and open it in a modern browser. You need an internet connection, because the 3D library (three.js) and the font load from the web.
 
 ## What's in it
 
@@ -39,4 +41,4 @@ If it runs slowly, set **Detail** to Medium or Low on the start screen.
 
 ## Saving
 
-When the game runs from this repository, your username, wins, coins and items are saved in your own browser. Clearing the browser's data erases them. Saving to an account and the admin panel work only in the version hosted on Claude.
+When the game runs from this repository, your username, wins, coins and items are saved in your own browser. Clearing the browser's data erases them. Saving to an account works only in the version hosted on Claude.
