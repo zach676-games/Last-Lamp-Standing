@@ -18,6 +18,7 @@ The whole game is one file, `index.html`. You can also download it and open it i
 - Five weapons in four rarities, plus two boss weapons
 - Two bosses: The Snuffer and Old Cinderjaw
 - An item shop with more than 150 items, paid for with coins earned by playing
+- Original lobby music, played live by the game
 - Mouse and keyboard, or touch controls on a phone
 
 ## Controls
