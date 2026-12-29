@@ -17,9 +17,10 @@ The whole game is one file, `index.html`. You can also download it and open it i
 - Walls, floors and ramps to build, and walls, rocks and roofs to climb
 - Twelve weapons in four rarities, plus two boss weapons
 - Three kinds of car to drive, crash and shoot from
+- Gliders in dozens of shapes, from a rubber duck to a paper dragon, with mid-air tricks
 - Crouching, to make yourself a smaller target and harder to notice
 - Two bosses: The Snuffer and Old Cinderjaw
-- An item shop with more than 280 items, including avatars, neckwear, boots and gun skins, paid for with coins earned by playing
+- An item shop with more than 300 items, including avatars, neckwear, boots and gun skins, paid for with coins earned by playing
 - First-person and third-person views, with recoil on every gun
 - Original lobby music, played live by the game
 - Mouse and keyboard, or touch controls on a phone
@@ -31,12 +32,12 @@ The whole game is one file, `index.html`. You can also download it and open it i
 | W A S D | Move |
 | Mouse | Look and fire |
 | Right click | Aim |
-| Space | Leap, open kite, jump, climb |
+| Space | Leap, open glider, jump, climb |
 | Shift | Run |
 | X | Crouch |
 | 1 to 5 | Mallet and weapons |
 | R | Reload |
-| E | Open a crate, swap a weapon, or get in or out of a car |
+| E | Open a crate, swap a weapon, get in or out of a car, or do a trick while gliding |
 | Q, F, C | Wall, floor, ramp |
 | H, G | Use oil or glass |
 | V | First or third person |
