@@ -16,6 +16,7 @@ The whole game is one file, `index.html`. You can also download it and open it i
 - A rising sea instead of a shrinking circle; the orange line shows where it will reach next
 - Walls, floors and ramps to build, and walls, rocks and roofs to climb
 - Twelve weapons in four rarities, plus two boss weapons
+- Three kinds of car to drive, crash and shoot from
 - Crouching, to make yourself a smaller target and harder to notice
 - Two bosses: The Snuffer and Old Cinderjaw
 - An item shop with more than 280 items, including avatars, neckwear, boots and gun skins, paid for with coins earned by playing
@@ -35,7 +36,7 @@ The whole game is one file, `index.html`. You can also download it and open it i
 | X | Crouch |
 | 1 to 5 | Mallet and weapons |
 | R | Reload |
-| E | Open a crate or swap a weapon |
+| E | Open a crate, swap a weapon, or get in or out of a car |
 | Q, F, C | Wall, floor, ramp |
 | H, G | Use oil or glass |
 | V | First or third person |
@@ -43,6 +44,8 @@ The whole game is one file, `index.html`. You can also download it and open it i
 | P | Pause |
 
 If it runs slowly, set **Detail** to Medium or Low on the start screen.
+
+In a car, W A S D drives and Space brakes. With the mallet in hand, the fire button honks.
 
 ## Saving
 
