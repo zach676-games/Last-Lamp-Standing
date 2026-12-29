@@ -12,12 +12,13 @@ The whole game is one file, `index.html`. You can also download it and open it i
 
 ## What's in it
 
-- An island with nine areas, from Wick Harbour to the lighthouse at Beacon Top
+- A colorful island with nine different areas, from Wick Harbour to the lighthouse at Beacon Top
 - A rising sea instead of a shrinking circle; the orange line shows where it will reach next
 - Walls, floors and ramps to build, and walls, rocks and roofs to climb
-- Five weapons in four rarities, plus two boss weapons
+- Twelve weapons in four rarities, plus two boss weapons
+- Crouching, to make yourself a smaller target and harder to notice
 - Two bosses: The Snuffer and Old Cinderjaw
-- An item shop with more than 150 items, paid for with coins earned by playing
+- An item shop with more than 280 items, including avatars, neckwear, boots and gun skins, paid for with coins earned by playing
 - First-person and third-person views, with recoil on every gun
 - Original lobby music, played live by the game
 - Mouse and keyboard, or touch controls on a phone
@@ -31,6 +32,7 @@ The whole game is one file, `index.html`. You can also download it and open it i
 | Right click | Aim |
 | Space | Leap, open kite, jump, climb |
 | Shift | Run |
+| X | Crouch |
 | 1 to 5 | Mallet and weapons |
 | R | Reload |
 | E | Open a crate or swap a weapon |
