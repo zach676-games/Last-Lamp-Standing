@@ -1,6 +1,6 @@
 # Last Lamp Standing
 
-A 3D battle royale that runs in the browser. Twenty-four lantern-headed lamplings drop onto one island at dusk, and the sea is coming up. Loot, build, climb, and keep your flame lit longer than everyone else.
+A 3D battle royale that runs in the browser. Twenty-four lantern-headed lamplings drop onto one island, and the sea is coming up. Loot, build, climb, and keep your flame lit longer than everyone else.
 
 It is single-player: the other 23 lamplings and both bosses are controlled by the computer.
 
@@ -15,7 +15,8 @@ The whole game is one file, `index.html`. You can also download it and open it i
 - A colorful island with nine different areas, from Wick Harbour to the lighthouse at Beacon Top
 - A rising sea instead of a shrinking circle; the orange line shows where it will reach next
 - Walls, floors and ramps to build, and walls, rocks and roofs to climb
-- Twelve weapons in four rarities, plus two boss weapons
+- Twenty-two weapons in four rarities, plus two boss weapons
+- Seven kinds of weather to switch between, from sunny to thunderstorm to snow
 - Three kinds of car to drive, crash and shoot from
 - Gliders in dozens of shapes, from a rubber duck to a paper dragon, with mid-air tricks
 - Crouching, to make yourself a smaller target and harder to notice
@@ -41,6 +42,7 @@ The whole game is one file, `index.html`. You can also download it and open it i
 | Q, F, C | Wall, floor, ramp |
 | H, G | Use oil or glass |
 | V | First or third person |
+| T | Change the weather |
 | M | Map |
 | P | Pause |
 
