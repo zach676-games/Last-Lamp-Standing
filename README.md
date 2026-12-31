@@ -21,7 +21,7 @@ The whole game is one file, `index.html`. You can also download it and open it i
 - Gliders in dozens of shapes, from a rubber duck to a paper dragon, with mid-air tricks
 - Crouching, to make yourself a smaller target and harder to notice
 - Two bosses: The Snuffer and Old Cinderjaw
-- An item shop with more than 300 items, including avatars, neckwear, boots and gun skins, paid for with coins earned by playing
+- An item shop with more than 400 items, including avatars, neckwear, boots and gun skins, paid for with coins earned by playing
 - First-person and third-person views, with recoil on every gun
 - Original lobby music, played live by the game
 - Mouse and keyboard, or touch controls on a phone
