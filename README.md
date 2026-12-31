@@ -1,8 +1,8 @@
 # Last Lamp Standing
 
-A 3D battle royale that runs in the browser. Twenty-four lantern-headed lamplings drop onto one island, and the sea is coming up. Loot, build, climb, and keep your flame lit longer than everyone else.
+A 3D battle royale that runs in the browser, with 14 more game modes. Twenty-four lantern-headed lamplings drop onto one island, and the sea is coming up. Loot, build, climb, and keep your flame lit longer than everyone else.
 
-It is single-player: the other 23 lamplings and both bosses are controlled by the computer.
+It is single-player: all the other lamplings and both bosses are controlled by the computer.
 
 ## Play
 
@@ -26,6 +26,28 @@ The whole game is one file, `index.html`. You can also download it and open it i
 - Original lobby music, played live by the game
 - Mouse and keyboard, or touch controls on a phone
 
+## Game modes
+
+Pick one on the start screen.
+
+| Mode | Goal |
+|---|---|
+| Battle royale | Be the last of 24 still lit as the sea rises |
+| Team battle | Eight against eight, first team to snuff 40 |
+| Free-for-all | Twelve lamplings, first to 15 |
+| Gun ladder | Each lampling you snuff gives you the next gun; finish with the mallet |
+| Night watch | Hold out against eight waves with three friends |
+| Hold the beacon | Six against six, stand in the moving light to score |
+| Island rally | Race five rivals for two laps through twelve gates |
+| Duel | One against one, first to win 5 rounds |
+| One spark | Every hit snuffs, and each one earns you another shot |
+| Shadow tag | Stay lit while the shadows spread |
+| Spark scramble | Collect 25 glowing sparks |
+| Lantern heist | Steal the other team's lantern three times |
+| Boss hunt | Beat both bosses with three friends |
+| Ring glide | Fly your glider through 26 of 39 rings |
+| Smash derby | Ram seven other cars until yours is the last one running |
+
 ## Controls
 
 | Key | Action |
@@ -48,7 +70,7 @@ The whole game is one file, `index.html`. You can also download it and open it i
 
 If it runs slowly, set **Detail** to Medium or Low on the start screen.
 
-In a car, W A S D drives and Space brakes. With the mallet in hand, the fire button honks.
+In a car, W A S D drives and Space brakes. In the rally, E takes you back to the last gate. With the mallet in hand, the fire button honks.
 
 ## Saving
 
